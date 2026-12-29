@@ -1,11 +1,11 @@
 {
   "UniqueModName": "NBKRedSpy_MiniMapMoveCamera",
   "Assemblies": [
-    "MiniMapMoveCamera.dll"
+    "MiniMapMoveCamera_Bootstrap.dll"
   ],
   "Dependencies": [],
   "SteamTags": [
-    "1.0",
+    "1.1",
     "Quality of Life"
   ]
 }
